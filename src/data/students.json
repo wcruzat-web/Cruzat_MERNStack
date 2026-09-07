@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Wency",
+    "age": 20,
+    "birthday": "November 14, 2005",
+    "studentNumber": "202400456",
+    "course": "BSIT",
+    "section": "7"
+  },
+  {
+    "id": 2,
+    "name": "John",
+    "age": 20,
+    "birthday": "April 01, 2006",
+    "studentNumber": "202400699",
+    "course": "BSCS",
+    "section": "7"
+  },
+  {
+    "id": 3,
+    "name": "Albien",
+    "age": 20,
+    "birthday": "August 31, 2005",
+    "studentNumber": "202400458",
+    "course": "BSIT",
+    "section": "7"
+  }
+]
