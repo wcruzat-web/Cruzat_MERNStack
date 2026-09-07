@@ -1,5 +1,5 @@
-import { StudentCard } from "./assets/components/StudentCard";
-import { Subject } from "./assets/components/Subject";
+import { StudentCard } from "./components/StudentCard";
+import { Subject } from "./components/Subject";
 
 export default function App() {
   const studentData = {
