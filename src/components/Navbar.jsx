@@ -5,6 +5,7 @@ export default function Navbar() {
     <nav className="bg-gray-800 p-4 text-white flex justify-center items-center space-x-25">
       <Link to="/">Home</Link>
       <Link to="/students">Students</Link>
+      <Link to="/add-student">Add Student</Link>
     </nav>
   );
 }

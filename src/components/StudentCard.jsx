@@ -28,7 +28,6 @@ export const StudentCard = ({ id, name, studentNumber, course, section }) => {
       >
         See Full Details
       </Link>
-      <button></button>
     </div>
   );
 };
