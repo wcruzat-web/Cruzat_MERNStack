@@ -27,7 +27,8 @@ export default function StudentDetails({
           {student.name}
         </p>
         <p>
-          <span className="font-semibold text-gray-900">Age:</span> {student.age}
+          <span className="font-semibold text-gray-900">Age:</span>{" "}
+          {student.age}
         </p>
         <p>
           <span className="font-semibold text-gray-900">Birthday:</span>{" "}
@@ -38,7 +39,8 @@ export default function StudentDetails({
           {student.studentNumber}
         </p>
         <p>
-          <span className="font-semibold text-gray-900">Course:</span> {student.course}
+          <span className="font-semibold text-gray-900">Course:</span>{" "}
+          {student.course}
         </p>
         <p>
           <span className="font-semibold text-gray-900">Section:</span>{" "}

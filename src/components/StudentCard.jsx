@@ -1,12 +1,6 @@
 import { Link } from "react-router-dom";
 
-export const StudentCard = ({
-  id,
-  name,
-  studentNumber,
-  course,
-  section,
-}) => {
+export const StudentCard = ({ id, name, studentNumber, course, section }) => {
   return (
     <div className="max-w-md mx-auto my-4 p-6 bg-white rounded-xl shadow-md border border-gray-200 text-left">
       <h2 className="text-xl font-bold text-blue-600 mb-4 pb-2 border-b border-gray-200">
@@ -34,6 +28,7 @@ export const StudentCard = ({
       >
         See Full Details
       </Link>
+      <button></button>
     </div>
   );
 };

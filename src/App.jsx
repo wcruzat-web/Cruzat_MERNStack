@@ -13,12 +13,10 @@ export default function App() {
         <Navbar />
       </nav>
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<Home />} />P
         <Route path="/students" element={<Students />} />
         <Route path="/student/:id" element={<StudentDetails {...students} />} />
       </Routes>
-
-   
     </BrowserRouter>
   );
 }
