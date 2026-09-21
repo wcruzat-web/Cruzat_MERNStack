@@ -19,8 +19,6 @@ export default function AddStudent() {
       yearLevel: Number(e.target.yearLevel.value),
       sex: e.target.sex.value,
     });
-
-    console.log(student);
   }
 
   return (
@@ -67,7 +65,7 @@ export default function AddStudent() {
           <option value="" selected>
             Sex
           </option>
-          <option value="Male">Male</option>
+          <option className="" value="Male">Male</option>
           <option value="Female">Female</option>
         </select>
         <button
